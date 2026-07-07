@@ -1,6 +1,6 @@
 - 👋 Hi, I’m Abhinav Kesarwani
-- 👀 I’m interested in Python and Machine Learning
-- 🌱 I’m currently learning DSA in C++
+- 👀 I’m interested in Python, Data Science, Machine Learning and Deep Learning
+- 🌱 I’m currently exploring Generative AI
 - 📫 How to reach me abhinavkesarwani38@gmail.com
 - 😄 Pronouns: He/Him
 - 💡 I’m fascinated by the intersection of AI and Transportation.
