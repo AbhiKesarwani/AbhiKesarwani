@@ -2,7 +2,7 @@
 
 # Hi, I'm Abhinav Kesarwani 👋
 
-### AI & Data Science Engineer · Generative AI · LLMs · AI Agents · Software Engineering
+### Generative AI · LLM Engineering · Machine Learning · Software Engineering · Data Science
 
 <p>
   <a href="https://github.com/AbhiKesarwani">GitHub</a> ·
@@ -16,11 +16,11 @@
 
 ## 👨‍💻 About Me
 
-I'm a B.Tech student in **Artificial Intelligence & Data Science** at **Gati Shakti Vishwavidyalaya**, with a focus on building practical AI systems and software that move beyond prototypes.
+I'm a B.Tech student in **Artificial Intelligence & Data Science** at **Gati Shakti Vishwavidyalaya**, focused on building practical AI systems and software with an emphasis on **Generative AI, LLM engineering, RAG, machine learning, and software engineering**.
 
-My interests sit at the intersection of **Generative AI, LLM applications, RAG, AI agents, backend engineering, and cloud-native systems**. I enjoy taking an idea from architecture and experimentation to a working, deployable system.
+I enjoy working across the full path from **system design and experimentation to backend development, evaluation, and deployment**. My interests include LLM applications, retrieval systems, AI-powered automation, and cloud-native AI platforms.
 
-I have also gained industry experience at **Siemens**, working on Python-based engineering automation and AI-oriented solutions.
+🎓 **CGPA:** 8.89 / 10
 
 ---
 
@@ -28,114 +28,124 @@ I have also gained industry experience at **Siemens**, working on Python-based e
 
 | Area | Focus |
 | --- | --- |
-| 🤖 Generative AI | LLM applications, prompt engineering, model integration |
-| 🔎 RAG & Search | Document intelligence, semantic search, re-ranking, vector retrieval |
-| 🧩 AI Agents | Agentic workflows, orchestration, automated reasoning pipelines |
+| 🤖 Generative AI | LLM applications, RAG, LoRA fine-tuning, prompt engineering |
+| 🔎 Retrieval & Search | Hybrid retrieval, semantic search, reranking, document intelligence |
+| 🧩 AI Systems | AI agents, orchestration, evaluation, AI-powered automation |
 | ⚙️ Software Engineering | Python services, REST APIs, backend systems, automation |
 | ☁️ Cloud & DevOps | AWS, Docker, Kubernetes, CI/CD, observability |
-| 📊 Data & ML | Machine learning, NLP, computer vision, optimization |
+| 📊 ML & Data | Machine learning, NLP, computer vision, optimization |
 
 ---
 
 ## 💼 Experience
 
 ### Siemens — Technical Intern
+**May 2026 – August 2026 · Pune, Maharashtra**
 
-Worked on **Python-based engineering automation and AI-powered tools**, with an emphasis on practical software solutions for engineering workflows.
+- Delivered **five Python-based engineering automation and software projects**.
+- Reduced manual intervention and project execution time by approximately **15%**.
+- Contributed to **AI-powered software assurance and engineering productivity** initiatives.
 
-- Built and improved automation workflows using Python
-- Worked with engineering data and software tooling
-- Explored AI-assisted approaches for engineering applications
-- Applied software engineering practices to real-world technical problems
+### Delhi Metro Rail Corporation (DMRC) — IT Intern
+**May 2025 – June 2025 · New Delhi**
+
+- Developed and deployed an **AI-powered Indoor Navigation System** for the DMRC Academy.
+- Built a solution currently supporting navigation for **100+ daily visitors**.
+- Automated **trip-chart generation** while gaining experience with enterprise-scale transportation systems.
 
 ---
 
 ## 🚀 Featured Projects
 
+### 🔐 [SecureDocAI — Privacy-Preserving Offline RAG](https://github.com/AbhiKesarwani/SecureDocAI)
+
+A fully offline enterprise RAG framework for privacy-preserving document intelligence using local SLMs and a modular retrieval pipeline.
+
+- Indexed **35K+ document chunks** from **25+ heterogeneous documents**.
+- Combined dense and lexical retrieval using **FAISS + BM25**, with OCR and transformer-based reranking.
+- Built an evaluation suite with **125 manually verified questions** and **15+ metrics**.
+- Proposed an **Evidence-Based Confidence Score (EBCS)** to improve transparency and reliability.
+
+**Stack:** Python · FAISS · BM25 · Sentence Transformers · Cross-Encoder · OCR · RAG · Local SLMs
+
+---
+
 ### 🤖 [AI Code Reviewer](https://github.com/AbhiKesarwani/AI_Reviewer)
 
-An AI-powered code review platform that integrates with GitHub to analyze pull requests and provide automated, structured feedback.
+A cloud-native AI code review platform that uses GitHub integrations and LLM-powered analysis to identify security, architecture, quality, and best-practice issues in pull requests.
 
-**Highlights:** GitHub Apps · LangGraph · LLMs · Docker · Kubernetes · AWS · PostgreSQL · CI/CD
+- Architected a platform of **5 microservices** for automated code analysis and review orchestration.
+- Built on **AWS EKS, Docker, Kubernetes, PostgreSQL, Redis, and GitHub Actions CI/CD**.
+- Integrated **LangFuse, Prometheus, and Grafana** for tracing, monitoring, and observability.
 
----
-
-### 🎙️ [AI Interview Coach](https://github.com/AbhiKesarwani/AI_Interview_Coach)
-
-A real-time conversational interview assistant designed to simulate interactive interview sessions using speech and LLM-powered responses.
-
-**Highlights:** Python · LangChain · Groq · Deepgram · Cartesia · WebRTC
+**Stack:** GPT-4o · GitHub Apps · LangGraph · AWS · Kubernetes · Docker · PostgreSQL · Redis
 
 ---
 
-### 📅 [Timetable Generator](https://github.com/AbhiKesarwani/Timetable_Generator_Genetic_Algorithm)
+## 🔬 Research
 
-A timetable optimization system using a **Genetic Algorithm** to generate schedules while handling constraints and competing requirements.
+**Accident Analysis and Safety Improvements in Indian Railways**
 
-**Highlights:** Python · Genetic Algorithms · Optimization · Constraint Handling
-
----
-
-### 🎪 [Campus Events & Resource Management System](https://github.com/AbhiKesarwani/CampusEventsClubResourceManagementSystem)
-
-A software system for managing campus events, clubs, resources, and related workflows through a centralized application.
-
-**Highlights:** Software Engineering · Database Systems · Backend Development · Application Design
+Accepted at **ICICST 2026**, to appear in **SSRN Proceedings (Elsevier)**.
 
 ---
 
-### 🚗 [Driver Monitoring System](https://github.com/AbhiKesarwani/Driver_Monitoring_System)
+## 🏆 Achievements
 
-A computer-vision-oriented project focused on monitoring driver behaviour and identifying potentially unsafe driving conditions.
-
-**Highlights:** Python · Computer Vision · Machine Learning · Real-time Monitoring
+- 🥈 **2nd Place** in two university-level hackathons for AI-powered transportation and enterprise software solutions.
+- 🥉 **3rd Rank** in the HCL GUVI Scholarship Program.
+- 📊 Conducted **Power BI workshops for 40+ Indian Air Force officers** on data visualization and decision-support analytics.
 
 ---
 
 ## 🛠️ Technical Skills
 
-### Languages
+### Programming
+`Python` `C++` `SQL`
 
-`Python` `C++` `SQL` `Java`
+### Generative AI & LLM Engineering
+`RAG` `LoRA` `Prompt Engineering` `Transformer Models` `Semantic Search`
 
-### AI / Machine Learning
+### Frameworks
+`PyTorch` `Hugging Face Transformers` `LangChain` `FastAPI` `Flask` `Scikit-learn`
 
-`PyTorch` `Transformers` `Scikit-learn` `NLP` `Computer Vision` `Machine Learning`
+### Retrieval & Document Intelligence
+`FAISS` `BM25` `Sentence Transformers` `Cross-Encoder Reranking` `OCR`
 
-### Generative AI
+### Deployment & Infrastructure
+`AWS` `Docker` `Kubernetes` `GitHub Actions` `CI/CD`
 
-`LLMs` `LangChain` `LangGraph` `RAG` `FAISS` `BM25` `Sentence Transformers` `Prompt Engineering`
-
-### Backend & APIs
-
-`Flask` `FastAPI` `REST APIs` `PostgreSQL` `MySQL`
-
-### Cloud & DevOps
-
-`AWS` `Docker` `Kubernetes` `GitHub Actions` `CI/CD` `Prometheus` `Grafana`
-
-### Tools
-
-`Git` `GitHub` `Linux` `Jupyter` `VS Code`
+### Database & Tools
+`MySQL` `Git`
 
 ---
 
 ## 🎯 Current Focus
 
-- Building production-oriented **Generative AI applications**
-- Designing reliable **RAG and document intelligence systems**
-- Exploring **AI agents and LLM orchestration**
-- Learning more about **LLM evaluation and fine-tuning**
+- Building reliable **Generative AI and LLM applications**
+- Designing and evaluating **RAG and document intelligence systems**
+- Exploring **LLM fine-tuning, AI agents, and orchestration**
 - Developing **cloud-native AI systems**
-- Strengthening **data structures, algorithms, and software engineering**
+- Strengthening **machine learning and software engineering fundamentals**
 
 ---
 
-## 📚 Education
+## 🎓 Education
 
-**B.Tech — Artificial Intelligence & Data Science**  
-**Gati Shakti Vishwavidyalaya**  
-Vadodara, Gujarat, India
+**B.Tech. in Artificial Intelligence & Data Science**  
+**Gati Shakti Vishwavidyalaya · Vadodara, Gujarat**  
+**Aug 2023 – Aug 2027 · CGPA: 8.89 / 10**
+
+---
+
+## 🤝 Leadership & Certifications
+
+**Leadership**  
+Placement Coordinator · Internship Coordinator · Marketing & PR Co-Coordinator, Business Club
+
+**Certifications**  
+NVIDIA — Applications of AI for Predictive Maintenance · Fundamentals of Deep Learning · Computer Vision for Industrial Inspection  
+IBM — Artificial Intelligence Fundamentals
 
 ---
 
