@@ -1,101 +1,160 @@
-<h1 align="center">Hi 👋, I'm Abhinav Kesarwani</h1>
+<div align="center">
 
-<h3 align="center">
-AI Engineer • Generative AI • LLM Engineering • Software Engineering
-</h3>
+# Hi, I'm Abhinav Kesarwani 👋
 
----
+### AI & Data Science Engineer · Generative AI · LLMs · AI Agents · Software Engineering
 
-## 🚀 About Me
+<p>
+  <a href="https://github.com/AbhiKesarwani">GitHub</a> ·
+  <a href="https://www.linkedin.com/in/abhinav-kesarwani/">LinkedIn</a> ·
+  <a href="mailto:abhinavkesarwani38@gmail.com">Email</a>
+</p>
 
-- 🎓 Final-year B.Tech student in **Artificial Intelligence & Data Science** at **Gati Shakti Vishwavidyalaya**
-- 💼 Technical Intern at **Siemens**, building Python automation solutions and AI-powered engineering tools
-- 🤖 Passionate about **Generative AI, Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), AI Agents, and Software Engineering**
-- 🔬 Researching **Privacy-Preserving Offline RAG Systems** for enterprise document intelligence
-- 🌱 Currently exploring **LLM Fine-tuning (LoRA), AI Agents, Cloud-native AI Systems, and Production AI Applications**
+</div>
 
 ---
 
-## 🛠️ Tech Stack
+## 👨‍💻 About Me
+
+I'm a B.Tech student in **Artificial Intelligence & Data Science** at **Gati Shakti Vishwavidyalaya**, with a focus on building practical AI systems and software that move beyond prototypes.
+
+My interests sit at the intersection of **Generative AI, LLM applications, RAG, AI agents, backend engineering, and cloud-native systems**. I enjoy taking an idea from architecture and experimentation to a working, deployable system.
+
+I have also gained industry experience at **Siemens**, working on Python-based engineering automation and AI-oriented solutions.
+
+---
+
+## 🧠 What I Build
+
+| Area | Focus |
+| --- | --- |
+| 🤖 Generative AI | LLM applications, prompt engineering, model integration |
+| 🔎 RAG & Search | Document intelligence, semantic search, re-ranking, vector retrieval |
+| 🧩 AI Agents | Agentic workflows, orchestration, automated reasoning pipelines |
+| ⚙️ Software Engineering | Python services, REST APIs, backend systems, automation |
+| ☁️ Cloud & DevOps | AWS, Docker, Kubernetes, CI/CD, observability |
+| 📊 Data & ML | Machine learning, NLP, computer vision, optimization |
+
+---
+
+## 💼 Experience
+
+### Siemens — Technical Intern
+
+Worked on **Python-based engineering automation and AI-powered tools**, with an emphasis on practical software solutions for engineering workflows.
+
+- Built and improved automation workflows using Python
+- Worked with engineering data and software tooling
+- Explored AI-assisted approaches for engineering applications
+- Applied software engineering practices to real-world technical problems
+
+---
+
+## 🚀 Featured Projects
+
+### 🤖 [AI Code Reviewer](https://github.com/AbhiKesarwani/AI_Reviewer)
+
+An AI-powered code review platform that integrates with GitHub to analyze pull requests and provide automated, structured feedback.
+
+**Highlights:** GitHub Apps · LangGraph · LLMs · Docker · Kubernetes · AWS · PostgreSQL · CI/CD
+
+---
+
+### 🎙️ [AI Interview Coach](https://github.com/AbhiKesarwani/AI_Interview_Coach)
+
+A real-time conversational interview assistant designed to simulate interactive interview sessions using speech and LLM-powered responses.
+
+**Highlights:** Python · LangChain · Groq · Deepgram · Cartesia · WebRTC
+
+---
+
+### 📅 [Timetable Generator](https://github.com/AbhiKesarwani/Timetable_Generator_Genetic_Algorithm)
+
+A timetable optimization system using a **Genetic Algorithm** to generate schedules while handling constraints and competing requirements.
+
+**Highlights:** Python · Genetic Algorithms · Optimization · Constraint Handling
+
+---
+
+### 🎪 [Campus Events & Resource Management System](https://github.com/AbhiKesarwani/CampusEventsClubResourceManagementSystem)
+
+A software system for managing campus events, clubs, resources, and related workflows through a centralized application.
+
+**Highlights:** Software Engineering · Database Systems · Backend Development · Application Design
+
+---
+
+### 🚗 [Driver Monitoring System](https://github.com/AbhiKesarwani/Driver_Monitoring_System)
+
+A computer-vision-oriented project focused on monitoring driver behaviour and identifying potentially unsafe driving conditions.
+
+**Highlights:** Python · Computer Vision · Machine Learning · Real-time Monitoring
+
+---
+
+## 🛠️ Technical Skills
 
 ### Languages
-- Python • C++ • SQL
+
+`Python` `C++` `SQL` `Java`
 
 ### AI / Machine Learning
-- Hugging Face Transformers
-- LangChain
-- RAG
-- Prompt Engineering
-- LoRA Fine-tuning
-- FAISS
-- BM25
-- Sentence Transformers
-- Cross-Encoder Re-ranking
-- Semantic Search
-- OCR
 
-### Backend & Cloud
-- Flask
-- FastAPI
-- REST APIs
-- Docker
-- Kubernetes
-- AWS
-- GitHub Actions
-- CI/CD
+`PyTorch` `Transformers` `Scikit-learn` `NLP` `Computer Vision` `Machine Learning`
 
-### Databases & Tools
-- MySQL
-- Git
-- GitHub
+### Generative AI
+
+`LLMs` `LangChain` `LangGraph` `RAG` `FAISS` `BM25` `Sentence Transformers` `Prompt Engineering`
+
+### Backend & APIs
+
+`Flask` `FastAPI` `REST APIs` `PostgreSQL` `MySQL`
+
+### Cloud & DevOps
+
+`AWS` `Docker` `Kubernetes` `GitHub Actions` `CI/CD` `Prometheus` `Grafana`
+
+### Tools
+
+`Git` `GitHub` `Linux` `Jupyter` `VS Code`
 
 ---
 
-## 📌 Featured Projects
+## 🎯 Current Focus
 
-### 🔹 SecureDocAI
-Privacy-preserving offline Retrieval-Augmented Generation (RAG) framework enabling enterprise document intelligence using local LLMs.
-
-**Tech:** Python • FAISS • BM25 • Sentence Transformers • OCR • RAG
-
----
-
-### 🔹 AI Code Reviewer
-Production-ready AI-powered code review platform using GitHub Apps and GPT-based workflows for automated code analysis.
-
-**Tech:** Python • GPT-4o • LangGraph • Docker • Kubernetes • AWS • PostgreSQL
+- Building production-oriented **Generative AI applications**
+- Designing reliable **RAG and document intelligence systems**
+- Exploring **AI agents and LLM orchestration**
+- Learning more about **LLM evaluation and fine-tuning**
+- Developing **cloud-native AI systems**
+- Strengthening **data structures, algorithms, and software engineering**
 
 ---
 
-### 🔹 AI Interview Coach
-Real-time conversational interview assistant powered by LLMs with speech-to-speech interaction.
+## 📚 Education
 
-**Tech:** Python • LangChain • Groq • Deepgram • Cartesia • WebRTC
-
----
-
-## 📈 Current Focus
-
-- Generative AI
-- Large Language Models
-- AI Agents
-- RAG Systems
-- AI Evaluation
-- Software Engineering
-- Cloud-native AI
+**B.Tech — Artificial Intelligence & Data Science**  
+**Gati Shakti Vishwavidyalaya**  
+Vadodara, Gujarat, India
 
 ---
 
-## 📫 Connect With Me
+## 📫 Let's Connect
 
-📧 **Email:** abhinavkesarwani38@gmail.com
+<div align="center">
 
-💼 **LinkedIn:**  
-https://www.linkedin.com/in/abhinav-kesarwani/
+<a href="https://github.com/AbhiKesarwani">
+  <img src="https://img.shields.io/badge/GitHub-AbhiKesarwani-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</a>
+<a href="https://www.linkedin.com/in/abhinav-kesarwani/">
+  <img src="https://img.shields.io/badge/LinkedIn-Abhinav%20Kesarwani-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="mailto:abhinavkesarwani38@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
 
-💻 **GitHub:**  
-https://github.com/AbhiKesarwani
+<br><br>
 
----
+*Building intelligent systems where AI meets real-world engineering.*
 
-⭐ *I enjoy building production-oriented AI systems that solve real-world problems using modern machine learning and software engineering practices.*
+</div>
