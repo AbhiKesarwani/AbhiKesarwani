@@ -125,7 +125,7 @@ AI-powered academic timetable generator using a **Genetic Algorithm** to create 
 
 **Stack:** Python · Flask · MySQL · Genetic Algorithms · HTML · CSS · JavaScript
 
-### 📊 Driver Monitoring Analytics
+### 📊 [Driver Monitoring Analytics](https://github.com/AbhiKesarwani/Driver_Monitoring_System)
 
 Power BI-based transportation safety analytics project analyzing approximately **74K driver monitoring records** to identify patterns in fatigue, distraction, overspeeding, and alert activity.
 
